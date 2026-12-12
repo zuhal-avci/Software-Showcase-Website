@@ -1,0 +1,121 @@
+{
+  "common": {
+    "loading": "Yükleniyor...",
+    "save": "Kaydet",
+    "cancel": "İptal",
+    "close": "Kapat",
+    "delete": "Sil",
+    "confirm": "Onayla",
+    "are_you_sure": "Emin misiniz?",
+    "action_irreversible": "Bu işlem geri alınamaz."
+  },
+  "welcome": "Yazılım Tanıtım Sitesine Hoş Geldiniz",
+  "language": "Dil",
+  "home": "Anasayfa",
+  "about": "Hakkımızda",
+  "contact": "İletişim",
+  "references": "Referanslar",
+  "documents": "Dokümanlar",
+  "regulations": "Yönetmelikler",
+  "standards": "Standartlar",
+  "signIn": "Giriş Yap",
+  "signUp": "Kayıt Ol",
+  "signOut": "Çıkış Yap",
+  "project_not_found": "Proje bulunamadı.",
+  "download_app": "Uygulamayı İndir",
+  "download_tooltip": "İndirebilmek için giriş yapmalısınız.",
+  "home_page": {
+    "slogan1": "Teknoloji ile Geleceği Tasarlayın.",
+    "slogan2": "Verimlilik. Hassasiyet. Güç.",
+    "projects_section_title": "Projelerimiz",
+    "total_downloads_label": "Toplam İndirme",
+    "details_button": "Detayları Görüntüle"
+  },
+  "documents_page": {
+    "title": "Yardımcı Teknik Standartlar",
+    "description": "Aşağıdaki listeden ilgili standardı seçerek inceleyebilirsiniz.",
+    "login_tooltip": "Görüntüleyebilmek için giriş yapmalısınız."
+  },
+  "coming_soon_page": {
+    "title": "Çok Yakında",
+    "description": "Bu sayfayı size sunmak için sıkı çalışıyoruz. Kreatif ekibimiz harika bir içerik hazırlıyor. Lütfen daha sonra tekrar kontrol edin!"
+  },
+  "project_detail_page": {
+    "total_downloads_text": "Bu proje {{count}} kez indirildi.",
+    "download_log_error": "İndirme kaydedilirken bir hata oluştu.",
+    "download_login_required": "İndirmek için giriş yapmalısınız."
+  },
+  "signIn_page": {
+    "title": "Hesabınıza Giriş Yapın",
+    "email_label": "E-posta Adresi",
+    "password_label": "Şifre",
+    "submit_button": "Güvenli Giriş Yap",
+    "forgot_password": "Şifremi Unuttum?",
+    "no_account": "Hesabınız yok mu?",
+    "link_to_signup": "Ücretsiz Kayıt Olun"
+  },
+  "signUp_page": {
+    "title": "Yeni Bir Hesap Oluşturun",
+    "firstName_label": "Ad",
+    "lastName_label": "Soyad",
+    "email_label": "E-posta Adresi",
+    "password_label": "Şifre",
+    "country_label": "Ülke",
+    "address_label": "Adres",
+    "company_label": "Şirket (İsteğe Bağlı)",
+    "submit_button": "Hesabımı Oluştur",
+    "placeholder_firstName": "Adınızı girin",
+    "placeholder_lastName": "Soyadınızı girin",
+    "placeholder_email": "ornek@sirket.com",
+    "placeholder_password": "Güçlü bir şifre seçin",
+    "placeholder_address": "Sokak, şehir vb...",
+    "placeholder_company": "Şirket adı, vergi numarası vb.",
+    "has_account": "Zaten bir hesabınız var mı?",
+    "link_to_signin": "Giriş Yap"
+  },
+  "forgot_password_page": {
+    "title": "Şifrenizi mi Unuttunuz?",
+    "subtitle": "E-posta adresinizi girin, size bir sıfırlama bağlantısı gönderelim.",
+    "submit_button": "Sıfırlama Bağlantısı Gönder",
+    "back_to_login": "Giriş Ekranına Dön",
+    "success_message": "E-postanıza bir sıfırlama bağlantısı gönderildi. Lütfen gelen kutunuzu kontrol edin."
+  },
+  "reset_password_page": {
+    "title": "Yeni Bir Şifre Oluşturun",
+    "new_password_label": "Yeni Şifre",
+    "confirm_password_label": "Yeni Şifreyi Onayla",
+    "submit_button": "Şifreyi Değiştir",
+    "checking_link": "Bağlantı kontrol ediliyor...",
+    "success_message": "Şifreniz başarıyla değiştirildi. Şimdi giriş yapabilirsiniz."
+  },
+  "user_profile_page": {
+    "title": "Profilim",
+    "update_button": "Profili Güncelle",
+    "info_updated_success": "Profiliniz başarıyla güncellendi.",
+    "your_info_header": "Bilgileriniz"
+  },
+  "errors": {
+    "all_fields_required": "Lütfen tüm zorunlu alanları doldurun.",
+    "email_in_use": "Bu e-posta adresi zaten kullanılıyor.",
+    "weak_password": "Şifre en az 6 karakter olmalıdır.",
+    "signup_generic": "Kayıt sırasında bir hata oluştu.",
+    "login_invalid": "Hatalı e-posta veya şifre.",
+    "login_generic": "Giriş yapılırken bir hata oluştu.",
+    "user_not_found": "Bu e-postaya sahip bir kullanıcı bulunamadı.",
+    "passwords_dont_match": "Şifreler eşleşmiyor.",
+    "invalid_code": "Şifre sıfırlama bağlantısı geçersiz veya süresi dolmuş.",
+    "generic_error": "Bir hata oluştu. Lütfen tekrar deneyin."
+  },
+  "projects": {
+    "easyroad": {
+      "name": "EasyRoad Eklentisi",
+      "title": "EasyRoad Proje Detayları",
+      "description": "EasyRoad sürecinizi daha hızlı, daha verimli ve daha doğru hale getirmek için tasarlanan EasyRoad Eklentisi ile tanışın. Bu güçlü eklenti, CAD programınızı bir adım öteye taşıyarak yol tasarımınızı, mühendislik hesaplamalarınızı ve proje planlamanızı basitleştirir. Karmaşık mühendislik hesaplamalarını hızlı ve doğru bir şekilde yapın. CAD yazılımınızla tam uyumlu olan bu eklenti, projelerinizi profesyonel bir şekilde yönetmenizi sağlar."
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} Alyasoft. Tüm Hakları Saklıdır.",
+    "privacy_policy": "Gizlilik Politikası",
+    "terms_of_service": "Hizmet Şartları"
+  }
+}

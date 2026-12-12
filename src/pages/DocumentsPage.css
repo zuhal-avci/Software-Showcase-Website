@@ -1,0 +1,124 @@
+
+:root {
+  --primary-bg: #f8f9fa;
+  --surface-bg: #ffffff;
+  --border-color: #e9ecef;
+  --text-primary: #212529;
+  --text-secondary: #6c757d;
+  --accent-color: #007bff;
+  --shadow-sm: 0 2px 4px rgba(0,0,0,0.05);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.1);
+  --shadow-lg: 0 10px 30px rgba(0,0,0,0.15);
+  --border-radius: 0.75rem;
+  --transition-speed: 0.3s;
+}
+
+body {
+  background-color: var(--primary-bg);
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+
+.documents-page-layout { padding: 1rem; }
+.documents-page-layout.selection-mode .list-panel { display: block; }
+.documents-page-layout.selection-mode .pdf-viewer-container,
+.documents-page-layout.selection-mode .mobile-ui-elements { display: none; }
+.list-header h1 { font-size: 1.75rem; font-weight: 700; margin-bottom: 0.5rem; }
+.list-header p { font-size: 1rem; color: var(--text-secondary); margin-bottom: 1.5rem; }
+
+.documents-page-layout.viewing-mode .list-panel { display: none; }
+.documents-page-layout.viewing-mode .pdf-viewer-container { display: block; position: fixed; top: 0; left: 0; width: 100%; height: 100vh; z-index: 10; }
+.pdf-iframe { width: 100%; height: 100%; border: none; }
+
+.mobile-action-bar { display: flex; position: fixed; bottom: 0; left: 0; width: 100%; padding: 1rem; background: linear-gradient(to top, rgba(0,0,0,0.7), transparent); z-index: 30; justify-content: center; align-items: center; }
+.mobile-action-bar button { display: flex; align-items: center; gap: 0.75rem; background-color: var(--surface-bg); border: none; color: var(--text-primary); font-size: 1rem; font-weight: 600; cursor: pointer; padding: 0.75rem 1.5rem; border-radius: 999px; box-shadow: var(--shadow-md); }
+.mobile-drawer { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 40; pointer-events: none; }
+.drawer-backdrop { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, 0.5); opacity: 0; transition: opacity var(--transition-speed) ease; }
+.drawer-content { position: absolute; bottom: 0; left: 0; width: 100%; max-height: 85vh; background-color: var(--primary-bg); border-top-left-radius: 1.25rem; border-top-right-radius: 1.25rem; box-shadow: 0 -8px 24px rgba(0,0,0,0.15); transform: translateY(100%); transition: transform var(--transition-speed) cubic-bezier(0.22, 1, 0.36, 1); display: flex; flex-direction: column; }
+.drawer-header { display: flex; justify-content: space-between; align-items: center; padding: 0.75rem 1.5rem; border-bottom: 1px solid var(--border-color); flex-shrink: 0; }
+.drawer-header h2 { font-size: 1.25rem; font-weight: 600; }
+.close-drawer-btn { background: none; border: none; padding: 0.5rem; cursor: pointer; border-radius: 50%; }
+.close-drawer-btn svg { width: 1.5rem; height: 1.5rem; color: var(--text-secondary); }
+.drawer-content .document-list { padding: 1rem; overflow-y: auto; flex-grow: 1; }
+.mobile-drawer.open { pointer-events: auto; }
+.mobile-drawer.open .drawer-backdrop { opacity: 1; }
+.mobile-drawer.open .drawer-content { transform: translateY(0); }
+
+
+@media (min-width: 1024px) {
+  
+  .documents-page-layout {
+    display: flex;
+    padding: 0;
+  }
+
+
+  .documents-page-layout.viewing-mode {
+    height: 100vh;
+    overflow: hidden; 
+    background-color: var(--primary-bg);
+  }
+  
+
+  .documents-page-layout.selection-mode .list-panel {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-right: none;
+    height: auto;
+    min-height: 100vh;
+    padding: 2rem;
+    background-color: var(--surface-bg);
+  }
+  .documents-page-layout.selection-mode .pdf-viewer-container {
+    display: none;
+  }
+  
+
+  .documents-page-layout.viewing-mode .list-panel {
+    display: block !important;
+    width: 420px;
+    height: 100%; 
+    overflow-y: auto;
+    border-right: 1px solid var(--border-color);
+    padding: 1rem;
+    flex-shrink: 0;
+    background-color: var(--surface-bg);
+  }
+  .documents-page-layout.viewing-mode .pdf-viewer-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    height: 100%; 
+    padding: 2rem;
+    position: relative;
+  }
+
+
+  .documents-page-layout.viewing-mode .pdf-iframe {
+    border: 1px solid var(--border-color);
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-lg);
+    background-color: #fff;
+  }
+  
+  .documents-page-layout.viewing-mode .list-header { display: none; }
+  .mobile-ui-elements { display: none !important; }
+  .back-button-wrapper { display: block; }
+}
+
+
+.document-list { list-style: none; padding: 0; margin: 0; }
+.document-item { padding: 1rem 1.25rem; border: 1px solid var(--border-color); border-radius: var(--border-radius); margin-bottom: 0.75rem; background-color: var(--surface-bg); cursor: pointer; transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease; }
+.document-item:hover { transform: translateY(-3px); box-shadow: var(--shadow-sm); border-color: var(--accent-color); }
+.document-item.disabled { cursor: not-allowed; background-color: var(--primary-bg); opacity: 0.8; }
+.document-name { font-weight: 500; color: var(--text-primary); line-height: 1.4; }
+.permanent-login-warning { display: flex; align-items: center; background-color: #fff3cd; color: #664d03; padding: 1rem; border-radius: var(--border-radius); margin: 1.5rem 0; font-size: 0.9rem; border: 1px solid #ffecb5; }
+.warning-icon { width: 1.5rem; height: 1.5rem; margin-right: 0.75rem; flex-shrink: 0; }
+.back-button-wrapper { margin-bottom: 1.5rem; display: none; }
+.back-button { display: inline-flex; align-items: center; gap: 0.5rem; background: none; border: none; color: var(--text-secondary); font-size: 1rem; font-weight: 500; cursor: pointer; padding: 0.5rem 1rem; margin-left: -1rem; border-radius: var(--border-radius); transition: background-color var(--transition-speed), color var(--transition-speed); }
+.back-button:hover { background-color: var(--primary-bg); color: var(--text-primary); }
+.back-button svg { width: 1.25rem; height: 1.25rem; }

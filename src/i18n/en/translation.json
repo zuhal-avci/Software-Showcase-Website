@@ -1,0 +1,121 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "delete": "Delete",
+    "confirm": "Confirm",
+    "are_you_sure": "Are you sure?",
+    "action_irreversible": "This action cannot be undone."
+  },
+  "welcome": "Welcome to the Software Showcase Site",
+  "language": "Language",
+  "home": "Home",
+  "about": "About Us",
+  "contact": "Contact",
+  "references": "References",
+  "documents": "Documents",
+  "regulations": "Regulations",
+  "standards": "Standards",
+  "signIn": "Sign In",
+  "signUp": "Sign Up",
+  "signOut": "Sign Out",
+  "project_not_found": "Project not found.",
+  "download_app": "Download The App",
+  "download_tooltip": "You must be logged in to download.",
+  "home_page": {
+    "slogan1": "Design the Future with Technology.",
+    "slogan2": "Efficiency. Precision. Power.",
+    "projects_section_title": "Our Projects",
+    "total_downloads_label": "Total Downloads",
+    "details_button": "View Details"
+  },
+  "documents_page": {
+    "title": "Helper Technical Standards",
+    "description": "You can review the relevant standard by selecting it from the list below.",
+    "login_tooltip": "You must be logged in to view."
+  },
+  "coming_soon_page": {
+    "title": "Coming Soon",
+    "description": "We are working hard to bring this page to you. Our creative team is preparing something amazing. Please check back later!"
+  },
+  "project_detail_page": {
+    "total_downloads_text": "This project has been downloaded {{count}} times.",
+    "download_log_error": "An error occurred while logging the download.",
+    "download_login_required": "You must be logged in to download."
+  },
+  "signIn_page": {
+    "title": "Sign In to Your Account",
+    "email_label": "Email Address",
+    "password_label": "Password",
+    "submit_button": "Sign In Securely",
+    "forgot_password": "Forgot Password?",
+    "no_account": "Don't have an account?",
+    "link_to_signup": "Sign Up for Free"
+  },
+  "signUp_page": {
+    "title": "Create a New Account",
+    "firstName_label": "First Name",
+    "lastName_label": "Last Name",
+    "email_label": "Email Address",
+    "password_label": "Password",
+    "country_label": "Country",
+    "address_label": "Address",
+    "company_label": "Company (Optional)",
+    "submit_button": "Create My Account",
+    "placeholder_firstName": "Enter your first name",
+    "placeholder_lastName": "Enter your last name",
+    "placeholder_email": "example@company.com",
+    "placeholder_password": "Choose a strong password",
+    "placeholder_address": "Street, city, etc...",
+    "placeholder_company": "Company name, tax number etc.",
+    "has_account": "Already have an account?",
+    "link_to_signin": "Sign In"
+  },
+  "forgot_password_page": {
+    "title": "Forgot Your Password?",
+    "subtitle": "Enter your email address and we'll send you a reset link.",
+    "submit_button": "Send Reset Link",
+    "back_to_login": "Back to Sign In",
+    "success_message": "A reset link has been sent to your email. Please check your inbox."
+  },
+  "reset_password_page": {
+    "title": "Create a New Password",
+    "new_password_label": "New Password",
+    "confirm_password_label": "Confirm New Password",
+    "submit_button": "Change Password",
+    "checking_link": "Checking link...",
+    "success_message": "Your password has been changed successfully. You can now sign in."
+  },
+  "user_profile_page": {
+    "title": "My Profile",
+    "update_button": "Update Profile",
+    "info_updated_success": "Your profile has been updated successfully.",
+    "your_info_header": "Your Information"
+  },
+  "errors": {
+    "all_fields_required": "Please fill in all required fields.",
+    "email_in_use": "This email address is already in use.",
+    "weak_password": "Password must be at least 6 characters.",
+    "signup_generic": "An error occurred during registration.",
+    "login_invalid": "Incorrect email or password.",
+    "login_generic": "An error occurred during sign-in.",
+    "user_not_found": "No user was found with this email.",
+    "passwords_dont_match": "Passwords do not match.",
+    "invalid_code": "The password reset link is invalid or has expired.",
+    "generic_error": "An error occurred. Please try again."
+  },
+  "projects": {
+    "easyroad": {
+      "name": "EasyRoad Plugin",
+      "title": "EasyRoad Project Details",
+      "description": "Meet the EasyRoad Plugin, designed to make your EasyRoad process faster, more efficient, and more accurate. This powerful plugin takes your CAD program a step further, simplifying your road design, engineering calculations, and project planning. Perform complex engineering calculations quickly and accurately. Fully compatible with your CAD software, this plugin allows you to manage your projects professionally."
+    }
+  },
+  "footer": {
+    "copyright": "© {{year}} Alyasoft. All Rights Reserved.",
+    "privacy_policy": "Privacy Policy",
+    "terms_of_service": "Terms of Service"
+  }
+}
